@@ -1,0 +1,17 @@
+{
+  "name": "sakura-variation-node",
+  "version": "1.0.0",
+  "description": "Node (real-CPU) version of 'Sakura Variation Inspired By M.M.' — a generative piece whose melody bends with the machine's breath.",
+  "type": "commonjs",
+  "main": "sakura_variation_node.js",
+  "scripts": {
+    "start": "node sakura_variation_node.js"
+  },
+  "keywords": ["generative-music", "web-audio", "node", "synthesis", "meredith-monk"],
+  "author": "Daisuke Matsuoka",
+  "homepage": "https://dm99x.net/sakura_variation/sakura_variation.html",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "speaker": "^0.5.5"
+  }
+}
